@@ -1,0 +1,30 @@
+%% 論文まとめ - メインファイル
+\documentclass[a4paper,11pt,dvipdfmx]{jsarticle}
+
+\input{config.sty}
+
+\title{論文まとめ}
+\author{}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+\newpage
+
+%% ここに各論文の要約を追加していきます
+%% カテゴリごとに\section{}で分類し、その下に論文を追加
+
+\section{自然言語処理}
+\input{summaries/vaswani2017.tex}
+\input{summaries/devlin2019.tex}
+
+\section{コンピュータビジョン}
+\input{summaries/he2016.tex}
+
+\newpage
+\bibliography{papers}
+\bibliographystyle{plain}
+
+\end{document}

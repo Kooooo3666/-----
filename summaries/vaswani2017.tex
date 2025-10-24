@@ -1,0 +1,33 @@
+%% Attention is All You Need
+
+\paperinfo{Attention is All You Need}{Vaswani et al.}{2017}{vaswani2017attention}
+
+\subsubsection*{研究背景・動機}
+従来のニューラル機械翻訳モデルはRNNやLSTMをベースとしており、系列処理が逐次的であるため並列化が困難であった。また、長距離依存関係の学習にも課題があった。
+
+\subsubsection*{提案手法}
+TransformerアーキテクチャはRNNを完全に排除し、Attention機構のみで構成される。
+\begin{itemize}
+  \item Self-Attention機構により、入力系列の各位置が他の全位置との関係を直接計算
+  \item Multi-Head Attentionで複数の表現部分空間を学習
+  \item Positional Encodingで位置情報を付与
+  \item Encoder-Decoder構造の両方でAttentionを活用
+\end{itemize}
+
+\subsubsection*{主な結果}
+WMT 2014英独翻訳タスクでBLEUスコア28.4、英仏翻訳タスクで41.8を達成し、当時の最高性能を記録。学習時間も大幅に短縮された。
+
+\subsubsection*{自分のメモ}
+\begin{itemize}
+  \item 現代の大規模言語モデル（GPT, BERTなど）の基礎となった重要論文
+  \item Attentionの計算量はO(n²)だが、並列化により高速化が可能
+  \item 様々なタスクへの応用可能性が高い（画像、音声など）
+  \item Positional Encodingの設計が重要
+\end{itemize}
+
+\subsubsection*{関連論文}
+BERT \cite{devlin2019bert}など、この論文を基にした多くのモデルが提案されている。
+
+\vspace{1em}
+\hrule
+\vspace{1em}

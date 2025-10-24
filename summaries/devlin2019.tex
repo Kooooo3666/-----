@@ -1,0 +1,33 @@
+%% BERT
+
+\paperinfo{BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding}{Devlin et al.}{2019}{devlin2019bert}
+
+\subsubsection*{研究背景・動機}
+既存の言語モデルは単方向（left-to-rightまたはright-to-left）であり、双方向の文脈を同時に考慮できなかった。事前学習と微調整のパラダイムをより効果的にする必要があった。
+
+\subsubsection*{提案手法}
+BERTは双方向Transformerを用いた事前学習モデル。
+\begin{itemize}
+  \item Masked Language Model (MLM): 入力トークンの一部をマスクし、文脈から予測
+  \item Next Sentence Prediction (NSP): 2つの文の関係性を学習
+  \item Transformer Encoder \cite{vaswani2017attention}を使用
+  \item 大規模コーパスで事前学習後、タスク固有のデータでファインチューニング
+\end{itemize}
+
+\subsubsection*{主な結果}
+11のNLPタスクで当時の最高性能を達成。GLUE、SQuAD、SWAGなどのベンチマークで大幅な改善を示した。
+
+\subsubsection*{自分のメモ}
+\begin{itemize}
+  \item 事前学習+ファインチューニングのアプローチを確立
+  \item 双方向性が重要な性能向上の要因
+  \item 計算リソースが大量に必要（large版は340M parameters）
+  \item 多言語版やドメイン特化版など、様々な派生モデルが登場
+\end{itemize}
+
+\subsubsection*{関連論文}
+Transformer \cite{vaswani2017attention}をベースに構築。
+
+\vspace{1em}
+\hrule
+\vspace{1em}

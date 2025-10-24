@@ -1,0 +1,34 @@
+%% ResNet
+
+\paperinfo{Deep Residual Learning for Image Recognition}{He et al.}{2016}{he2016deep}
+
+\subsubsection*{研究背景・動機}
+深いニューラルネットワークは理論的には表現力が高いが、実際には深くするほど勾配消失問題により学習が困難になり、性能が劣化する問題があった。
+
+\subsubsection*{提案手法}
+Residual Learning（残差学習）を導入したResidual Network (ResNet)を提案。
+\begin{itemize}
+  \item Skip connection（shortcut connection）により、入力をそのまま出力に加算
+  \item 学習対象を$H(x)$から$F(x) = H(x) - x$（残差）に変更
+  \item 恒等写像が学習しやすくなり、深いネットワークでも最適化が容易に
+  \item Bottleneck構造で計算効率を向上
+\end{itemize}
+
+\subsubsection*{主な結果}
+ImageNetで152層のネットワークを学習し、エラー率3.57\%を達成（人間の性能を超える）。ILSVRC 2015で優勝。COCO detection/segmentationでも最高性能。
+
+\subsubsection*{自分のメモ}
+\begin{itemize}
+  \item 非常にシンプルなアイデアだが効果は絶大
+  \item 深いネットワークの学習を可能にした画期的な手法
+  \item 画像認識以外のタスク（物体検出、セグメンテーション）でも広く使用
+  \item ResNet-50, ResNet-101などが標準的なバックボーンネットワークに
+  \item Identity mappingの重要性を示した
+\end{itemize}
+
+\subsubsection*{関連論文}
+後続の多くのCNNアーキテクチャに影響を与えた。
+
+\vspace{1em}
+\hrule
+\vspace{1em}

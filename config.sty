@@ -1,0 +1,33 @@
+%% 共通設定ファイル
+
+% 日本語対応（jsarticleを使用するため不要）
+% \usepackage[utf8]{inputenc}
+% \usepackage[japanese]{babel}
+
+% 数式・記号
+\usepackage{amsmath,amssymb,amsthm}
+
+% 図表
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{float}
+
+% 引用・参考文献
+\usepackage{cite}
+\usepackage[hidelinks]{hyperref}
+
+% ページレイアウト
+\usepackage[margin=2.5cm]{geometry}
+
+% カスタムコマンド（論文要約用）
+\newcommand{\paperinfo}[4]{
+  \subsection{#1}
+  \textbf{著者:} #2 \\
+  \textbf{年:} #3 \\
+  \textbf{引用:} \cite{#4} \\
+}
+
+% セクションスタイル
+\usepackage{titlesec}
+\titleformat{\section}{\Large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection}{1em}{}

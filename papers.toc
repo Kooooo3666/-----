@@ -1,0 +1,5 @@
+\contentsline {section}{\numberline {1}自然言語処理}{2}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Attention is All You Need}{2}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding}{2}{subsection.1.2}%
+\contentsline {section}{\numberline {2}コンピュータビジョン}{3}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Deep Residual Learning for Image Recognition}{3}{subsection.2.1}%
